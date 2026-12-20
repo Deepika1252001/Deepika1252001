@@ -21,15 +21,11 @@
 
 ---
 
-## 🔮 About Me
-
-- 💼 Senior Frontend Engineer with **5+ years of experience**
-- ⚛️ Specialized in **React.js, Next.js, TypeScript, JavaScript**
-- 🧩 Strong experience in **microfrontend architecture** and **component-driven development**
-- 🚀 Improved app performance by **35–40%** using code splitting, lazy loading, memoization and Core Web Vitals optimizations
-- ♿ Built accessible interfaces aligned with **WCAG 2.1**
-- 🌍 Comfortable in **remote, async-first teams** with **EST overlap**
-- 🧠 Focused on scalable UI systems, clean architecture, and great developer experience
+## About Me
+💼 Senior Frontend Engineer with 5+ years of experience, including backend work with Node.js, Express.js and MongoDB
+🧩 Experienced in microfrontend architecture, reusable component libraries and performance optimization
+🤖 Built AI-powered recommendation interfaces for a multi-portal expert services platform
+📍 Bengaluru, India. Available immediately for remote and office roles across India
 
 > _"Building scalable, accessible and high-performance web experiences — one component at a time."_
 
@@ -47,52 +43,64 @@
 ---
 
 ## 💼 Experience Highlights
-### **Senior Frontend Engineer (Contract) | MilliPixels Interactive LLP — Client: Reach plcApr 2026 – Sep 2026 • Remote**
-- Worked as a Senior Frontend Engineer on Reach plc’s digital subscription storefronts using Piano, delivering and
-maintaining customer-facing subscription experiences across multiple UK publication brands.
-- Developed and maintained global and publication-specific storefront templates using HTML, CSS, JavaScript,
-responsive design, and Piano template/configuration logic.
-- Delivered reusable UI enhancements across subscription landing pages, modals, CTA components, FAQs,
-app-download experiences, and plan-selection journeys, while preserving bespoke publication behaviour.
-- Implemented device- and configuration-driven storefront behaviour, including conditional App Store / Google
-Play content, responsive layouts, reusable variables, and publication-specific feature flags.
-- Managed frontend changes across Sandbox, Dev, QA, Pre-Prod, and Production environments, collaborating with
-product, QA, design, and engineering teams to validate releases and minimize regressions.
-- Contributed within a storefront and microfrontend ecosystem, handling production fixes, cross-publication rollouts,
-Git/PR workflows, and responsive UI quality across mobile, tablet, and desktop.
+### Senior Software Engineer | NeoSoft Technology
 
-### **Senior Frontend Engineer (SDE III) | Infosol Technosol**
-- Delivered frontend features across multiple production releases
-- Built **25+ reusable React.js + TypeScript components**
-- Reduced feature turnaround time by **25%**
-- Mentored engineers and improved PR quality standards
+Mar 2026 – Sep 2026 · Noida, India
 
-### **Frontend Engineer (SDE II) | Teachmint Technologies**
-- Built a **microfrontend-based component library** used across multiple teams
-- Reduced duplicate development effort by **30%**
-- Improved performance by **35%**
-- Implemented SSR/ISR and improved SEO and page speed
+Led frontend architecture and end-to-end delivery with React.js, Next.js and TypeScript
+Built AI-powered recommendation interfaces and workflow automation for Client, Expert, Admin and Audience portals
+Designed reusable, responsive UI components shared across portals
+Optimized performance with SSR/ISR, code splitting, lazy loading and caching
+Implemented secure authentication and RBAC, backed by Node.js, Express.js and MongoDB
+SDE I | Delta ITech Solutions
 
-### **Frontend Engineer (SDE I) | Cyber Impulse Software Solution**
-- Developed responsive and accessible UIs
-- Reduced page load time by **40%**
-- Built reusable component libraries and scalable state management flows
+Apr 2021 – Jan 2026 · Bengaluru, India
 
----
+Improved page load speed by 40% through lazy loading, code splitting and memoization
+Developed a microfrontend component library that cut development time by 30%
+Reduced unnecessary re-renders by 30% with Redux Toolkit and Context API
+Integrated REST and GraphQL APIs, secured with JWT, OAuth and MFA
+Automated CI/CD pipelines with GitHub Actions, Docker and Kubernetes on AWS
+
+
 
 ## 🚀 Selected Projects
 
-### **Quick-Sale — E-Commerce Platform**
-- Built a modular frontend with **30+ reusable components**
-- Added **i18n**, accessibility improvements and advanced search/filter flows
+### **Top Brass — AI-Powered Expert Services Platform**
+- Developed **four portals** (Client, Expert, Admin, Audience) with React.js, Next.js, TypeScript and Node.js
+- Integrated **AI-powered recommendations** and workflow automation
+- Built end-to-end flows for expert onboarding, interview scheduling and service booking
 
-### **Only-Jewels — MERN Stack E-Commerce**
-- Developed scalable frontend architecture for a full MERN project
-- Optimized bundle size and improved initial load time
+### **US Foods — Online Ordering & Inventory Management**
+- Built a restaurant supply ordering platform with **real-time inventory tracking**
+- Designed **REST APIs** and MongoDB schemas secured with JWT and RBAC
+- Automated stock alerts and wrote tests with Jest and React Testing Library
 
-### **AI-Enhanced Feature Prototype**
-- Built AI-powered search and recommendation prototype
-- Designed contextual UI interactions for better engagement
+### **ETSY — E-Commerce Web Application**
+- Built a responsive e-commerce app on a **microfrontend architecture** with Next.js, TypeScript, Redux and React Query
+- Created reusable components with infinite scrolling and modular UI blocks
+
+### **Suning — E-Commerce Application**
+- Developed a storefront with React.js, TypeScript, Redux-Thunk and Node.js
+- Created a **reusable UI library** and integrated GraphQL APIs to reduce over-fetching
+
+### **EventUp — Event Booking Platform**
+- Built a responsive booking SPA with React Hooks and Tailwind CSS
+- Achieved **85%+ Lighthouse scores** in performance, accessibility, best practices and SEO
+
+## 🤖 AI Projects (In Progress)
+
+### **AI Knowledge Assistant — RAG Chat with Citations**
+- Answers questions only from uploaded documents and **cites the file and page**
+- Uses embeddings, **vector search** and streaming responses
+
+### **AI Tools Agent — Tool Calling with Human Approval**
+- Calls weather, currency and calculator tools with **Zod-validated inputs**
+- Asks for **user approval** before any sensitive action
+
+### **AI E-commerce Assistant — Natural-Language Product Search**
+- Turns requests like "waterproof shoes under 5k" into **product filters**
+- Adds product comparison, recommendations and a keyword search fallback
 
 ---
 <div id="connect">
