@@ -88,7 +88,7 @@ Automated CI/CD pipelines with GitHub Actions, Docker and Kubernetes on AWS
 - Built a responsive booking SPA with React Hooks and Tailwind CSS
 - Achieved **85%+ Lighthouse scores** in performance, accessibility, best practices and SEO
 
-## 🤖 AI Projects (In Progress)
+## 🤖 AI Projects 
 
 ### **AI Knowledge Assistant — RAG Chat with Citations**
 - Answers questions only from uploaded documents and **cites the file and page**
