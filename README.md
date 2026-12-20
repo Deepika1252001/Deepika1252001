@@ -113,13 +113,13 @@ Automated CI/CD pipelines with GitHub Actions, Docker and Kubernetes on AWS
   <a href="https://www.linkedin.com/in/deepika-pal-659915382/">
     <img src="https://user-images.githubusercontent.com/63473496/212667680-1ccf7d0a-9f59-4be5-a2d0-b07effb04b6c.gif" height="60" width= auto>
   </a>
-  <a href="https://www.instagram.com/kanu_3962"><img src="https://user-images.githubusercontent.com/63473496/212668023-3f7aa65f-2a55-44f4-bc11-e1e7fea26cab.gif" height="60" width="auto"></a>
-  <a href="https://api.whatsapp.com/send?phone=9770478602&text=Hi!%Kanu!!">
+  <!-- <a href="https://www.instagram.com/kanu_3962"><img src="https://user-images.githubusercontent.com/63473496/212668023-3f7aa65f-2a55-44f4-bc11-e1e7fea26cab.gif" height="60" width="auto"></a> -->
+  <!-- <a href="https://api.whatsapp.com/send?phone=9770478602&text=Hi!%Kanu!!">
     <img src="https://user-images.githubusercontent.com/63473496/212668258-a33f94f5-0baf-4ab5-a2ac-83adafa8ecf0.gif" height="60" width="auto">
-  </a>
-  <a href="https://discord.com/users/kanupriya_pal#8827/">
+  </a> -->
+  <!-- <a href="https://discord.com/users/kanupriya_pal#8827/">
     <img src="https://user-images.githubusercontent.com/63473496/212670527-afccf7ca-4dfc-4f4c-bf91-19287be8a679.gif" height="60" width="auto">
-  </a>
+  </a> -->
 </div>
 ---
 
